@@ -77,8 +77,8 @@ The integration only calls `GET /matches?status=live`, which is available on
 | PRO | 300 | 10,000 | $29.99/mo |
 | ULTRA | 600 | 500,000 | $99.99/mo |
 
-On a free key, keep the update interval at 900 s or slower; for an always-on
-dashboard (faster updates or several tours), **Basic is recommended**.
+On a free key, keep the update interval at 900 s or slower. Faster updates or
+several tours need a paid plan, so check the daily figures above.
 
 ### A note on your quota
 
